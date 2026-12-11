@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2c"/>
+      <stop offset="1" stop-color="#16283c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#62d6c5"/>
+      <stop offset="1" stop-color="#73a9ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d7e7f7" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1050" cy="155" r="152" fill="#62d6c5" opacity=".06"/>
+  <circle cx="1050" cy="155" r="108" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.5"/>
+  <circle cx="1050" cy="155" r="72" fill="none" stroke="url(#accent)" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M966 155h168M1050 71v168" stroke="#d7e7f7" stroke-opacity=".14"/>
+  <circle cx="1050" cy="155" r="8" fill="url(#accent)"/>
+  <circle cx="966" cy="155" r="4" fill="#62d6c5"/>
+  <circle cx="1134" cy="155" r="4" fill="#73a9ff"/>
+  <circle cx="1050" cy="71" r="4" fill="#73a9ff"/>
+  <circle cx="1050" cy="239" r="4" fill="#62d6c5"/>
+  <rect x="72" y="58" width="42" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="132" fill="#f3f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing=".2">Manikanta Vempati</text>
+  <text x="74" y="174" fill="#a9bfd4" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" letter-spacing="2">SENIOR PYTHON DEVELOPER</text>
+  <text x="74" y="226" fill="#d1dfec" font-family="Segoe UI, Arial, sans-serif" font-size="17">Automation · Cloud systems · Intelligent document processing</text>
+  <text x="74" y="270" fill="#83d8ca" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="1.2">10+ YEARS BUILDING DATA &amp; AUTOMATION WORKFLOWS</text>
+</svg>
