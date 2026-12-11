@@ -12,7 +12,7 @@
 
 ## About
 
-Senior Python Developer with 10+ years of experience building software automation and data workflows across banking, healthcare, and higher education. I work across Python and SQL pipelines, APIs, cloud services, and intelligent document processing.
+Senior Python Developer with 11+ years of experience building software automation and data workflows across banking, healthcare, and higher education. I work across Python and SQL pipelines, APIs, cloud services, and intelligent document processing.
 
 [LinkedIn](https://www.linkedin.com/in/thegr8gv1) · [GitHub](https://github.com/thegr8gv1)
 
